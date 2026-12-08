@@ -1,0 +1,43 @@
+{
+    "buildId": "51277443195366142",
+    "clientId": "51014162722881154",
+    "gameId": "1816059595",
+    "language": "Russian",
+    "languages": [
+        "ru-RU"
+    ],
+    "name": "Mafia II",
+    "playTasks": [
+        {
+            "category": "game",
+            "isPrimary": true,
+            "languages": [
+                "*"
+            ],
+            "name": "Mafia II",
+            "path": "pc/mafia2.exe",
+            "type": "FileTask",
+            "workingDir": "pc"
+        },
+        {
+            "category": "document",
+            "languages": [
+                "*"
+            ],
+            "name": "Manual",
+            "path": "manual.pdf",
+            "type": "FileTask"
+        },
+        {
+            "category": "document",
+            "languages": [
+                "*"
+            ],
+            "link": "http://www.gog.com/support/mafia_ii_directors_cut",
+            "name": "Support",
+            "type": "URLTask"
+        }
+    ],
+    "rootGameId": "1816059595",
+    "version": 1
+}

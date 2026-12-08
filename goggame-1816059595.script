@@ -1,0 +1,18 @@
+{
+    "actions": [
+        {
+            "install": {
+                "action": "savePath",
+                "arguments": {
+                    "savePath": "{localappdata}/2K Games/Mafia II",
+                    "type": "folder"
+                }
+            },
+            "languages": [
+                "*"
+            ],
+            "name": "saveFolders"
+        }
+    ],
+    "productId": "1816059595"
+}
